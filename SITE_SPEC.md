@@ -1,55 +1,20 @@
-# Yao-Qi Zhang Academic Website
+# Yao-Qi Zhang academic website
 
-## Objective
+Yao-Qi Zhang’s English-language academic website is hosted on GitHub Pages.
 
-静态、简洁、正式的个人学术网站，部署目标为 GitHub Pages。网站突出研究方向、论文、履历和学术链接，同时保留一个独立的兴趣页，暂含 whisky、Quenya、theater。
+## Site and sources
 
-## Verified content boundary
+- The home page contains the author's profile and full publication list. It follows [Jon Barron’s template](https://github.com/jonbarron/jonbarron.github.io), with a black-and-white K₃,₃ graph beside the bio, original figures beside the papers, and pale-yellow highlighting.
+- `research.html`, `publications.html`, `talks.html`, `cv.html`, and `interests.html` retain their original URLs. The interests page includes the seven whisky photographs. The talks page includes Berlin and Pollica, with the Pollica slides available locally.
+- The bio and CV use the author’s supplied academic information. The homepage displays 张耀奇. The CV download in this copy uses the 16 October revision with the corrected PhD wording, research funding, and talks.
+- The 15 publications were cross-checked against [INSPIRE author record 1981598](https://inspirehep.net/authors/1981598) on 23 November 2026. Each illustration links to its exact arXiv version and PDF page. Source-asset paths are recorded in `papers.json`.
+- The publications are grouped by research topic. Nine papers are highlighted.
 
-- Source profile: INSPIRE-HEP author record 1981598.
-- Name: Yao-Qi Zhang / 张耀奇.
-- Current position: Postdoc, University of Hertfordshire, 2026–2028.
-- Previous education: Institute of Theoretical Physics, Chinese Academy of Sciences, 2020–2025; Beijing Normal University, 2016–2020.
-- ORCID: 0000-0001-9211-1952.
-- Publications: 14 records returned by the author query on 2026-08-26.
-- Additional CV facts: Song He as PhD advisor and one 2022 presentation.
+## Run locally
 
-Unconfirmed items remain omitted rather than invented. The original `my_CV 2` files are preserved unchanged.
+```sh
+python3 -m http.server 8000 --bind 127.0.0.1
+python3 check_site.py
+```
 
-## Tech stack and commands
-
-- Plain HTML, CSS, and JavaScript; no runtime framework or external dependency.
-- Preview: `python3 -m http.server 8000`
-- Check: `python3 check_site.py`
-- Python syntax check: `python3 -m py_compile check_site.py`
-
-## Pages
-
-- `index.html`: short profile and selected work.
-- `research.html`: research themes.
-- `publications.html`: 15 publication records, including arXiv:2610.06772 added on 2026-10-13.
-- `cv.html`: verified education, position, presentation, and awards.
-- `talks.html`: selected talks, with a public slide PDF for the Pollica cosmology/QLi talk.
-- `interests.html`: whisky, Quenya, and theater.
-
-## Boundaries
-
-- Always preserve INSPIRE-HEP / CV provenance, distinguish published papers from preprints, and keep the site deployable as static files.
-- Ask first before publishing, adding a portrait, exposing new personal information, or adding a framework or dependency.
-- Never invent biography, awards, talks, or research claims.
-
-## Confirmed release decisions
-
-- First release: English-only.
-- Home page: show both `Yao-Qi Zhang` and `张耀奇`.
-- Public email: `y.zhang59@herts.ac.uk`.
-- Current institutional affiliation: University of Hertfordshire.
-- No portrait in the first release.
-- The three interests begin with text-only introductory copy; images can be added later.
-- Target GitHub account: `Yao-QiZhang`; personal-site repository: `yao-qizhang.github.io`.
-- Publish publicly after local review.
-
-## Future inputs
-
-- The downloadable CV PDF is generated as `cv.pdf`; its LaTeX source is kept local and ignored from the public repository.
-- Add personal prose or images for the three interests when supplied.
+After editing `papers.json`, run `python3 render_publications.py` to refresh the publication lists. In the local authoring copy, this also updates the figure review sheet.

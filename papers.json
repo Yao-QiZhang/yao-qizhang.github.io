@@ -1,0 +1,427 @@
+[
+  {
+    "id": "de-sitter-wavefunction-polygon-graphs",
+    "topic": "cosmology",
+    "arxiv": "2610.06772",
+    "title": "de Sitter Wavefunction from Quadrangular Polylogarithms: Polygon Graphs",
+    "short_title": "Polygon graphs",
+    "authors": [
+      "Livia Ferro",
+      "Tomasz Łukowski",
+      "Shruti Paranjape",
+      "Lecheng Ren",
+      "Marcus Spradlin",
+      "Anastasia Volovich",
+      "He-Chen Weng",
+      "Yao-Qi Zhang"
+    ],
+    "venue": "arXiv preprint (2026)",
+    "inspire": "3212023",
+    "doi": null,
+    "summary": "For any one-loop polygon in conformally coupled cubic scalar theory, a type-B quadrangular polylogarithm gives the de Sitter wavefunction integrand.",
+    "highlighted": true,
+    "figure": {
+      "version": "v1",
+      "label": "Fig. 3, panel L₁",
+      "page": 11,
+      "width": 928,
+      "height": 1200,
+      "alt": "A centrally symmetric quadrangulation of a dodecagon, with a shaded central quadrilateral and its rooted dual tree.",
+      "tex": "draft5.tex",
+      "asset": "Figures/Fig4.tex (TikZ, L₁)"
+    }
+  },
+  {
+    "id": "de-sitter-wavefunction",
+    "topic": "cosmology",
+    "arxiv": "2605.06542",
+    "title": "de Sitter Wavefunction from Quadrangular Polylogarithms: Chain Graphs",
+    "short_title": "Chain graphs",
+    "authors": [
+      "Livia Ferro",
+      "Tomasz Łukowski",
+      "Lecheng Ren",
+      "Marcus Spradlin",
+      "Anastasia Volovich",
+      "He-Chen Weng",
+      "Yao-Qi Zhang"
+    ],
+    "venue": "arXiv preprint (2026)",
+    "inspire": "3152782",
+    "doi": null,
+    "summary": "We express de Sitter wavefunction coefficients for tree chains of any length in terms of quadrangular polylogarithms by matching their differential equations.",
+    "highlighted": true,
+    "figure": {
+      "version": "v1",
+      "label": "Fig. 2",
+      "page": 26,
+      "width": 1200,
+      "height": 1172,
+      "alt": "A polygon dissection with four colored regions marked S₀, S₁, S₂ and S₃ between labeled boundary vertices.",
+      "tex": "draft_v3.tex",
+      "asset": "Inline TikZ (fig:case33proof)"
+    }
+  },
+  {
+    "id": "generalised-cluster-adjacency",
+    "topic": "cosmology",
+    "arxiv": "2603.09965",
+    "title": "Generalised Cluster Adjacency for Cosmology",
+    "short_title": "Cluster adjacency",
+    "authors": [
+      "Mattia Capuano",
+      "Livia Ferro",
+      "Tomasz Łukowski",
+      "Alessandro Palazio",
+      "Yao-Qi Zhang"
+    ],
+    "venue": "JHEP 11 (2026) 010",
+    "inspire": "3128163",
+    "doi": "10.1007/JHEP11(2026)010",
+    "summary": "Total compatibility strongly constrains the de Sitter wavefunction symbol for any graph. All letters in each word must correspond to mutually compatible tubes on the extended graph, with each pair of tubes either nested or disjoint.",
+    "highlighted": true,
+    "figure": {
+      "version": "v2",
+      "label": "Fig. 2",
+      "page": 8,
+      "width": 1036,
+      "height": 1200,
+      "alt": "A hexagon with numbered vertices and the tube functions of the three-site chain written along its sides and diagonals.",
+      "tex": "Cluster_cosmology_v7.tex",
+      "asset": "figures/hex3.pdf"
+    }
+  },
+  {
+    "id": "loops-and-legs",
+    "topic": "abjm",
+    "arxiv": "2601.21980",
+    "title": "Loops and legs: ABJM amplitudes from f-graphs",
+    "short_title": "Loops and legs",
+    "authors": [
+      "Song He",
+      "Yao-Qi Zhang"
+    ],
+    "venue": "JHEP 05 (2026) 218",
+    "inspire": "3113019",
+    "doi": "10.1007/JHEP05(2026)218",
+    "summary": "We extract four-point ABJM integrands through six loops, six-point integrands through two loops, and the eight-point tree amplitude from squared amplitudes.",
+    "highlighted": false,
+    "figure": {
+      "version": "v2",
+      "label": "Eq. (2.12), left diagram",
+      "page": 8,
+      "width": 1200,
+      "height": 1051,
+      "alt": "A six-vertex planar f-graph with the box-wheel subgraph picked out in red and dashed numerator lines.",
+      "tex": "ampfromf.tex",
+      "asset": "images/pf_2_3_h2.pdf"
+    }
+  },
+  {
+    "id": "hidden-permutation-symmetry",
+    "topic": "abjm",
+    "arxiv": "2508.03813",
+    "title": "Hidden Permutation Symmetry of Squared Amplitudes in Aharony-Bergman-Jafferis-Maldacena Theory",
+    "short_title": "Permutation symmetry",
+    "authors": [
+      "Song He",
+      "Canxin Shi",
+      "Yichao Tang",
+      "Yao-Qi Zhang"
+    ],
+    "venue": "Phys. Rev. Lett. 135, 211601 (2025)",
+    "inspire": "2957971",
+    "doi": "10.1103/zswh-bwc9",
+    "summary": "Squared ABJM amplitudes at fixed N = n + L share a permutation-symmetric generating function, checked explicitly at N = 4, 6 and 8.",
+    "highlighted": true,
+    "figure": {
+      "version": "v1",
+      "label": "Eq. (24)",
+      "page": 4,
+      "width": 2090,
+      "height": 473,
+      "alt": "For eight dual points, the generating function F₈ is a sum of three bipartite f-graphs with coefficients 8, −4 and 2.",
+      "tex": "main.tex",
+      "asset": "Complete equation eq:F8b, with images/bf8_1.pdf, images/bf8_2.pdf and images/bf8_3.pdf"
+    }
+  },
+  {
+    "id": "conformal-integrals",
+    "topic": "sym",
+    "arxiv": "2502.08871",
+    "title": "Notes on conformal integrals: Coulomb branch amplitudes, magic identities, and bootstrap",
+    "short_title": "Conformal integrals",
+    "authors": [
+      "Song He",
+      "Xuhang Jiang",
+      "Jiahao Liu",
+      "Yao-Qi Zhang"
+    ],
+    "venue": "Phys. Rev. D 112, 076012 (2025)",
+    "inspire": "2879707",
+    "doi": "10.1103/gmp7-r9dz",
+    "summary": "Coulomb branch amplitudes yield identities among conformal integrals through six loops, and a bootstrap determines three nontrivial four-loop integrals.",
+    "highlighted": false,
+    "figure": {
+      "version": "v2",
+      "label": "Eq. (46), first equality",
+      "page": 21,
+      "width": 1292,
+      "height": 306,
+      "alt": "Zero equals the first four-loop integral diagram minus the second and third diagrams, plus their dihedral images.",
+      "tex": "sec3_magic_id.tex",
+      "asset": "graph/DCI4l2.pdf, graph/DCI4l5.pdf, graph/DCI4l6.pdf and the surrounding equation in eq:ma4, cropped from the first zero through + Dih."
+    }
+  },
+  {
+    "id": "cusp-limit",
+    "topic": "sym",
+    "arxiv": "2410.09859",
+    "title": "The cusp limit of correlators and a new graphical bootstrap for correlators/amplitudes to eleven loops",
+    "short_title": "The cusp limit",
+    "authors": [
+      "Song He",
+      "Canxin Shi",
+      "Yichao Tang",
+      "Yao-Qi Zhang"
+    ],
+    "venue": "JHEP 03 (2025) 192",
+    "inspire": "2839730",
+    "doi": "10.1007/JHEP03(2025)192",
+    "summary": "The double-triangle rule and one final triangle-rule constraint fix all planar f-graph coefficients of the four-point correlator of the half-BPS operator tr(φ²) through eleven loops. The antiprism coefficients follow a signed Catalan pattern, giving −42 at twelve loops.",
+    "highlighted": true,
+    "figure": {
+      "version": "v3",
+      "label": "Eq. (3.4), pinch operation",
+      "page": 9,
+      "width": 1196,
+      "height": 364,
+      "alt": "A red double triangle is pinched into a red two-edge cusp, with the two graphs linked by an arrow.",
+      "tex": "sec3_rule.tex",
+      "asset": "newimages/pinch_before.pdf and newimages/pinch_after.pdf, with the original implication arrow"
+    }
+  },
+  {
+    "id": "from-squared-amplitudes",
+    "topic": "sym",
+    "arxiv": "2408.04222",
+    "title": "From squared amplitudes to energy correlators",
+    "short_title": "Energy correlators",
+    "authors": [
+      "Song He",
+      "Xuhang Jiang",
+      "Qinglin Yang",
+      "Yao-Qi Zhang"
+    ],
+    "venue": "arXiv preprint (2024)",
+    "inspire": "2816361",
+    "doi": null,
+    "summary": "Collinear limits of squared tree amplitudes give leading-order energy-correlator integrands for up to eleven detectors in N=4 super Yang–Mills theory.",
+    "highlighted": true,
+    "figure": {
+      "version": "v1",
+      "label": "Fig. 1",
+      "page": 1,
+      "width": 1196,
+      "height": 487,
+      "alt": "In the collinear limit a squared amplitude factorizes into a one-to-N splitting function and a four-point squared amplitude normalized to one.",
+      "tex": "letter.tex",
+      "asset": "wholefig.pdf"
+    }
+  },
+  {
+    "id": "differential-equations",
+    "topic": "cosmology",
+    "arxiv": "2407.17715",
+    "title": "Differential equations and recursive solutions for cosmological amplitudes",
+    "short_title": "Cosmological recursions",
+    "authors": [
+      "Song He",
+      "Xuhang Jiang",
+      "Jiahao Liu",
+      "Qinglin Yang",
+      "Yao-Qi Zhang"
+    ],
+    "venue": "JHEP 01 (2025) 001",
+    "inspire": "2811055",
+    "doi": "10.1007/JHEP01(2025)001",
+    "summary": "Contracting edges of directed graphs gives first-order differential equations for cosmological time integrals, at tree level and for loop integrands in power-law FRW spacetime.",
+    "highlighted": true,
+    "figure": {
+      "version": "v1",
+      "label": "Eq. (2.15), left-hand tree",
+      "page": 12,
+      "width": 1105,
+      "height": 1196,
+      "alt": "A directed five-site tree with arrows from site 1 to sites 2 and 3, and from site 3 to sites 4 and 5.",
+      "tex": "cosmo.tex",
+      "asset": "Inline TikZ at eq:d5-site, left-hand side"
+    }
+  },
+  {
+    "id": "bcj-numerators",
+    "topic": "worldsheet",
+    "arxiv": "2312.01580",
+    "title": "One-loop Bern-Carrasco-Johansson numerators on quadratic propagators from the worldsheet",
+    "short_title": "One-loop BCJ numerators",
+    "authors": [
+      "Jin Dong",
+      "Yao-Qi Zhang",
+      "Yong Zhang"
+    ],
+    "venue": "Phys. Rev. D 109, L101905 (2024)",
+    "inspire": "2729911",
+    "doi": "10.1103/PhysRevD.109.L101905",
+    "summary": "Expanding worldsheet half-integrands in generalized Parke–Taylor factors yields one-loop BCJ numerators that obey Jacobi identities on cubic graphs with quadratic propagators.",
+    "highlighted": false,
+    "figure": {
+      "version": "v2",
+      "label": "Jacobi diagrams above Eq. (11)",
+      "page": 3,
+      "width": 1196,
+      "height": 391,
+      "alt": "Three one-loop graphs differ in how the two trees B1 and B2 attach, by a common branch or in opposite orders.",
+      "tex": "oneloopBCJ_PRD.tex",
+      "asset": "Three inline TikZ diagrams in Section III.A, immediately before numjac"
+    }
+  },
+  {
+    "id": "emergent-unitarity",
+    "topic": "abjm",
+    "arxiv": "2303.03035",
+    "title": "Emergent unitarity, all-loop cuts and integrations from the ABJM amplituhedron",
+    "short_title": "Emergent unitarity",
+    "authors": [
+      "Song He",
+      "Chia-Kai Kuo",
+      "Zhenjie Li",
+      "Yao-Qi Zhang"
+    ],
+    "venue": "JHEP 07 (2023) 212",
+    "inspire": "2638680",
+    "doi": "10.1007/JHEP07(2023)212",
+    "summary": "The geometry makes perturbative unitarity manifest at every loop order, and its bipartite structure forces cuts that isolate odd-point amplitudes to vanish. We extract the leading two-loop contribution to the cusp anomalous dimension by integrating the canonical forms.",
+    "highlighted": false,
+    "figure": {
+      "version": "v2",
+      "label": "Unnumbered unitarity diagram after Eq. (2.5)",
+      "page": 9,
+      "width": 2385,
+      "height": 630,
+      "alt": "A red double cut through the L-loop four-point amplitude equals a sum of products of two four-point amplitudes with loop orders L₁ and L₂ satisfying L₁ + L₂ = L − 1.",
+      "tex": "main.tex",
+      "asset": "figures/unitary.pdf"
+    }
+  },
+  {
+    "id": "covariant-color-kinematics",
+    "topic": "worldsheet",
+    "arxiv": "2211.05404",
+    "title": "Covariant color-kinematics duality, Hopf algebras, and permutohedra",
+    "short_title": "BCJ and permutohedra",
+    "authors": [
+      "Qu Cao",
+      "Jin Dong",
+      "Song He",
+      "Yao-Qi Zhang"
+    ],
+    "venue": "Phys. Rev. D 107, 026022 (2023)",
+    "inspire": "2180446",
+    "doi": "10.1103/PhysRevD.107.026022",
+    "summary": "The faces of a permutohedron organize the terms in tree-level BCJ numerators and give recursion relations in Yang–Mills and Yang–Mills–scalar theories.",
+    "highlighted": false,
+    "figure": {
+      "version": "v2",
+      "label": "Fig. 4, right panel",
+      "page": 8,
+      "width": 1090,
+      "height": 1240,
+      "alt": "The three-dimensional permutohedron is a truncated octahedron with the 24 permutations of four labels at its vertices.",
+      "tex": "2scalar_Letter.tex",
+      "asset": "figs/P4label2.pdf"
+    }
+  },
+  {
+    "id": "quadratic-propagators",
+    "topic": "worldsheet",
+    "arxiv": "2204.13659",
+    "title": "One-loop diagrams with quadratic propagators from the worldsheet",
+    "short_title": "Quadratic propagators",
+    "authors": [
+      "Bo Feng",
+      "Song He",
+      "Yong Zhang",
+      "Yao-Qi Zhang"
+    ],
+    "venue": "JHEP 08 (2022) 240",
+    "inspire": "2074233",
+    "doi": "10.1007/JHEP08(2022)240",
+    "summary": "Pairs of generalized one-loop Parke–Taylor factors generate trivalent diagrams with quadratic propagators at any multiplicity and for tensor numerators of arbitrary rank.",
+    "highlighted": false,
+    "figure": {
+      "version": "v3",
+      "label": "Fig. 1 (all four diagrams)",
+      "page": 12,
+      "width": 2400,
+      "height": 507,
+      "alt": "A one-loop box, a triangle and two bubbles with different external trees sit above their respective gon terms and propagator factors. Each diagram retains all four external-leg labels and its loop momentum.",
+      "tex": "main.tex",
+      "asset": "Inline TikZ, figure labeled fig:sometriva, complete diagram row"
+    }
+  },
+  {
+    "id": "all-loop-four-point",
+    "topic": "abjm",
+    "arxiv": "2204.08297",
+    "title": "All-Loop Four-Point Aharony-Bergman-Jafferis-Maldacena Amplitudes from Dimensional Reduction of the Amplituhedron",
+    "short_title": "Four-point ABJM",
+    "authors": [
+      "Song He",
+      "Chia-Kai Kuo",
+      "Zhenjie Li",
+      "Yao-Qi Zhang"
+    ],
+    "venue": "Phys. Rev. Lett. 129, 221604 (2022)",
+    "inspire": "2514326",
+    "doi": "10.1103/PhysRevLett.129.221604",
+    "summary": "Only bipartite graphs survive dimensional reduction in the negative-geometry expansion of the proposed four-point ABJM amplituhedron. We use this structure to compute its canonical form through five loops.",
+    "highlighted": true,
+    "figure": {
+      "version": "v3",
+      "label": "Fig. 1",
+      "page": 3,
+      "width": 1240,
+      "height": 614,
+      "alt": "Black and white vertices form the chain, star and box topologies that contribute to the four-loop form.",
+      "tex": "ABJM4geo.tex",
+      "asset": "figs/Omega4t2.pdf"
+    }
+  },
+  {
+    "id": "momentum-amplituhedron",
+    "topic": "abjm",
+    "arxiv": "2111.02576",
+    "title": "The momentum amplituhedron of SYM and ABJM from twistor-string maps",
+    "short_title": "Twistor-string maps",
+    "authors": [
+      "Song He",
+      "Chia-Kai Kuo",
+      "Yao-Qi Zhang"
+    ],
+    "venue": "JHEP 02 (2022) 148",
+    "inspire": "1960307",
+    "doi": "10.1007/JHEP02(2022)148",
+    "summary": "Twistor-string maps connect the worldsheet to the SYM momentum amplituhedron and suggest a three-dimensional counterpart for tree amplitudes in ABJM theory.",
+    "highlighted": true,
+    "figure": {
+      "version": "v2",
+      "label": "Fig. 1",
+      "page": 27,
+      "width": 1240,
+      "height": 1230,
+      "alt": "A diagram connects the positive worldsheet moduli space to the kinematic associahedron and the SYM and ABJM momentum amplituhedra. A possible six-dimensional target is marked with a question mark.",
+      "tex": "main.tex",
+      "asset": "M0nm2.pdf"
+    }
+  }
+]

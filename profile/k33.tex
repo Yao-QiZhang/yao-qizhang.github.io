@@ -1,0 +1,16 @@
+\documentclass[tikz,border=2mm]{standalone}
+\begin{document}
+\begin{tikzpicture}[line width=.43mm]
+  \foreach \vertex/\angle in {b1/90,w1/30,b2/-30,w2/-90,b3/-150,w3/150}
+    \coordinate (\vertex) at (\angle:17mm);
+
+  \foreach \blackvertex in {b1,b2,b3}
+    \foreach \whitevertex in {w1,w2,w3}
+      \draw (\blackvertex) -- (\whitevertex);
+
+  \foreach \vertex in {b1,b2,b3}
+    \filldraw[fill=black] (\vertex) circle[radius=1.6mm];
+  \foreach \vertex in {w1,w2,w3}
+    \filldraw[fill=white] (\vertex) circle[radius=1.6mm];
+\end{tikzpicture}
+\end{document}
