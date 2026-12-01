@@ -84,7 +84,13 @@ img { max-width: 100%; }
 .bio-figure a { display: block; }
 .bio-figure img { display: block; margin: auto; width: 100%; height: 11rem; object-fit: contain; }
 .inline-links { column-gap: .05rem; row-gap: .15rem; }
-.inline-links a + a::before { content: "/"; display: inline-block; padding: 0 .52em; color: #73787c; }
+.inline-links a + a::before {
+  content: "/";
+  content: "/" / "";
+  display: inline-block;
+  padding: 0 .52em;
+  color: #73787c;
+}
 .bio-links { margin-top: 1rem; }
 .home-nav { padding: .63rem .45rem; border-block: 1px solid var(--rule); }
 .home-nav a { color: var(--link); }
