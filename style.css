@@ -131,10 +131,6 @@ img { max-width: 100%; }
 .entry-date, .timeline dt { color: var(--muted); font-size: .91rem; }
 .entry-date { margin-bottom: .3rem; }
 .timeline > div { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr); gap: .6rem; padding: .35rem 0; }
-.whisky-gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.45rem 1rem; margin-top: 1.15rem; }
-.whisky-gallery img { display: block; width: 100%; height: auto; aspect-ratio: 4/3; object-fit: cover; }
-.whisky-gallery figcaption { margin-top: .35rem; color: var(--muted); font-size: .9rem; line-height: 1.45; }
-.whisky-gallery strong { display: block; color: var(--ink); }
 
 @media (max-width: 640px) {
   .site-shell, .site-header, .site-footer { width: calc(100% - 2rem); }
@@ -146,7 +142,6 @@ img { max-width: 100%; }
   .paper { grid-template-columns: 6.5rem minmax(0, 1fr); gap: .85rem; padding: .95rem .5rem; }
   .paper-media img { width: 6.4rem; height: 6.15rem; }
   .paper-summary { font-size: .95rem; }
-  .whisky-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (max-width: 480px) {

@@ -11,7 +11,6 @@ from render_publications import REVIEW_PAGE, ROOT, render
 
 PAGES = (
     "index.html", "research.html", "publications.html", "cv.html", "talks.html",
-    "interests.html",
 )
 if (ROOT / REVIEW_PAGE).is_file():
     PAGES += (REVIEW_PAGE,)
