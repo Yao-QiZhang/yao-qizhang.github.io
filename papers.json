@@ -1,5 +1,34 @@
 [
   {
+    "id": "laurent-phenomenon-algebras",
+    "topic": "cosmology",
+    "arxiv": "2612.23147",
+    "title": "Laurent Phenomenon Algebras for Cosmology",
+    "short_title": "LP algebras",
+    "authors": [
+      "Mattia Capuano",
+      "Livia Ferro",
+      "Tomasz Łukowski",
+      "Alessandro Palazio",
+      "Yao-Qi Zhang"
+    ],
+    "venue": "arXiv preprint (2026)",
+    "inspire": "3243020",
+    "doi": null,
+    "summary": "For any cosmological graph, we map maximal sets of compatible tubes to clusters of a graph LP algebra. Its exchange relations specialise to quadratic identities among wavefunction symbol letters.",
+    "highlighted": true,
+    "figure": {
+      "version": "v1",
+      "label": "Fig. 7, left diagram",
+      "page": 14,
+      "width": 1386,
+      "height": 768,
+      "alt": "Red and blue outlines mark the two tubes T and T′ in an exchange. The paths from i to j pass through their intersection.",
+      "tex": "main.tex",
+      "asset": "figures/lp-examples.tex (LoopMutationDiagram, left diagram)"
+    }
+  },
+  {
     "id": "de-sitter-wavefunction-polygon-graphs",
     "topic": "cosmology",
     "arxiv": "2610.06772",
